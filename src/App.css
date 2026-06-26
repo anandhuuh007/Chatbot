@@ -1,0 +1,32 @@
+
+.app-container {
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 15px 20px;
+  background: transparent;
+}
+
+.chatbot-header {
+  display: flex;
+  align-items: center;
+  justify-content: center; /* Center the title to look like a workspace workspace */
+  padding: 10px 10px 20px 10px;
+  border-bottom: 1px solid var(--border-color);
+  margin-bottom: 10px;
+  flex-shrink: 0;
+}
+
+.chatbot-title {
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.2em; /* High tracking uppercase */
+  text-transform: uppercase;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
