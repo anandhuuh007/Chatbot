@@ -137,3 +137,31 @@
     transform: translateY(0);
   }
 }
+
+/* ── Mobile ── */
+@media (max-width: 600px) {
+  .chat-message-row {
+    padding: 12px 14px;
+    gap: 6px;
+  }
+
+  .msg-sender {
+    font-size: 0.7rem;
+  }
+
+  .msg-content-body {
+    font-size: 0.9rem;
+  }
+
+  /* Let the image fill full width instead of capping at 480px */
+  .image-message-container {
+    max-width: 100%;
+  }
+
+  /* Download button full-width for easier tapping */
+  .download-btn {
+    width: 100%;
+    justify-content: center;
+    padding: 10px;
+  }
+}

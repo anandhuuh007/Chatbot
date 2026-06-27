@@ -4,6 +4,7 @@
   margin-left: auto;
   margin-right: auto;
   height: 100vh;
+  height: 100dvh; /* Dynamic viewport height — fixes mobile browser chrome issues */
   display: flex;
   flex-direction: column;
   padding: 15px 20px;
@@ -13,7 +14,7 @@
 .chatbot-header {
   display: flex;
   align-items: center;
-  justify-content: center; /* Center the title to look like a workspace workspace */
+  justify-content: center;
   padding: 10px 10px 20px 10px;
   border-bottom: 1px solid var(--border-color);
   margin-bottom: 10px;
@@ -23,10 +24,27 @@
 .chatbot-title {
   font-size: 0.9rem;
   font-weight: 700;
-  letter-spacing: 0.2em; /* High tracking uppercase */
+  letter-spacing: 0.2em;
   text-transform: uppercase;
   color: var(--text-primary);
   display: flex;
   align-items: center;
   gap: 10px;
+}
+
+/* ── Mobile ── */
+@media (max-width: 600px) {
+  .app-container {
+    padding: 10px 12px;
+  }
+
+  .chatbot-header {
+    padding: 8px 8px 14px 8px;
+    margin-bottom: 8px;
+  }
+
+  .chatbot-title {
+    font-size: 0.8rem;
+    letter-spacing: 0.15em;
+  }
 }

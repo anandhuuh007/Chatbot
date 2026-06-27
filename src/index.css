@@ -22,7 +22,17 @@ body {
   background-color: var(--bg-color);
   color: var(--text-primary);
   height: 100vh;
+  height: 100dvh;
   overflow: hidden;
+}
+
+/* On mobile, let the layout breathe when the soft keyboard opens */
+@media (max-width: 600px) {
+  body {
+    overflow: auto;
+    /* Prevent horizontal scroll from any element overflow */
+    overflow-x: hidden;
+  }
 }
 
 * {

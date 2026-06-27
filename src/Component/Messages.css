@@ -66,3 +66,12 @@
     opacity: 1;
   }
 }
+
+/* ── Mobile ── */
+@media (max-width: 600px) {
+  .chat-messages {
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 6px;
+  }
+}
